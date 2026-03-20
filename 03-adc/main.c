@@ -56,7 +56,7 @@ void get_temp_callback(const char* args) {
     printf("%f\n", temperature);  
 }
 
-// НОВЫЕ ФУНКЦИИ ТЕЛЕМЕТРИИ - РАСПОЛОЖЕНЫ ПРАВИЛЬНО
+
 void tm_start_callback(const char* args) {
     adc_task_set_state(ADC_TASK_STATE_RUN);
 }
